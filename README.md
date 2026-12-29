@@ -2,6 +2,8 @@
 
 青序面向在 Windows 本机研究和运行期货策略的个人用户。你可以用原生 Python 和天勤 TqSdk 编写策略，从历史数据中检验交易假设，在快期模拟中观察委托与持仓，再按需接入期货实盘。平台聚焦期货，不包含股票交易功能。
 
+[MIT 开源许可](LICENSE) · [下载源码包](https://github.com/haozimao/qingxu-futures/releases/tag/v1.2.5) · [参与开发](CONTRIBUTING.md)
+
 **版本 1.2.5** · Python 3.12 · TqSdk 3.10.6 · FastAPI · React
 
 ## 从交易假设到复盘
@@ -61,3 +63,7 @@ $env:QUANT_MANUAL_CONNECT = '1'
 本仓库提供后端、网页源码、四份内置策略和安装运维脚本。发布副本不附带个人账户、历史任务、私有策略版本、日志、开发机配置、第三方依赖目录或原工作区的测试数据。安装会在本机生成运行所需目录。
 
 天勤资料可查阅 [开发文档](https://doc.shinnytech.com/tqsdk/latest/index.html) 和 [API 参考](https://doc.shinnytech.com/tqsdk/latest/reference/index.html)。
+
+## 开源许可
+
+青序项目自有源码采用 [MIT 许可证](LICENSE)，包括 v1.2.5 标签对应的源码。分发时请保留版权和许可声明。TqSdk 等第三方依赖遵循各自的许可证与服务条款。

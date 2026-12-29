@@ -1,0 +1,1 @@
+{"name":"qingxu-quant","version":"0.2.0","private":true,"type":"module","scripts":{"build":"vite build","dev":"vite --host 127.0.0.1"},"dependencies":{"lucide-react":"0.468.0","monaco-editor":"0.52.2","react":"19.2.0","react-dom":"19.2.0"},"devDependencies":{"vite":"6.4.1"}}

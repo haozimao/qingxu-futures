@@ -1,0 +1,9 @@
+/* MCP 配置卡片在窄屏上换行，长路径仅在代码框内滚动。 */
+.mcp-config{grid-column:1/-1;min-width:0}
+.mcp-toolbar,.mcp-formats{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.mcp-toolbar{justify-content:space-between;gap:12px}
+.mcp-formats button{background:#f2f6f4;border:1px solid transparent;border-radius:6px;padding:8px 10px;font:inherit;font-size:12px;color:#47665c;cursor:pointer}
+.mcp-formats button[aria-pressed=true]{background:#e3f3eb;color:#115d48;border-color:#96cbb6;font-weight:600}
+.mcp-config .mcp-tip{font-size:12px;color:#566f66;line-height:1.65;margin:12px 0 0}
+.mcp-config textarea{display:block;box-sizing:border-box;width:100%;margin-top:10px;background:#f6f9f7;border:1px solid #dce8e1;border-radius:7px;padding:14px;font:13px/1.5 Consolas,monospace;color:#234f41;resize:vertical;white-space:pre;overflow:auto}
+@media(max-width:600px){.mcp-formats button{padding:8px 6px}.mcp-toolbar>.button{width:100%;justify-content:center}}

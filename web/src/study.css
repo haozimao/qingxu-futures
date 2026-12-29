@@ -1,0 +1,17 @@
+/* 研究工作区，宽表格在容器内滚动，小屏保留完整数值。 */
+.study-lab{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.study-lab .panel{min-width:0;padding:22px}
+.study-lab fieldset{border:none;padding:0;margin:0;min-width:0}
+.study-lab h4{margin:22px 0 10px}
+.study-lab p,.study-lab details{font-size:13px;line-height:1.8;margin:14px 0;color:#51645c}
+.study-lab summary{cursor:pointer;color:#165840;font-weight:600}
+.study-lab .table-wrap{max-width:100%;overflow:auto;max-height:380px}
+.study-lab .form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));margin:14px 0;gap:14px}
+.study-lab input,.study-lab select{max-width:100%;min-width:0}
+.study-lab select{border:1px solid #d4e0da;border-radius:8px;padding:8px;background:white}
+.study-actions,.study-tasks>div{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.study-tasks{background:#f5f8f6;padding:8px 14px;border-radius:10px;max-height:260px;overflow:auto;font-size:13px}
+.study-tasks label{cursor:pointer}
+.study-tasks input{margin-right:10px;accent-color:#156d52}
+.sidebar nav{overflow-y:auto;min-height:0}
+@media(max-width:720px){.study-lab .panel{padding:14px}.study-lab .panel-title{flex-wrap:wrap}}
